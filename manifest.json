@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Botão Flutuante Arrastável",
+  "version": "1.0",
+  "description": "Um botão flutuante que pode ser arrastado pela janela",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["http://protheus-des.sistemafiergs.org.br:20000/*",
+      "http://protheus.sistemafiergs.com.br:10000/webapp/*",
+      "http://*/webapp/*",
+      "http://erpjob03:8088/rest/"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
